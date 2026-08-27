@@ -47,6 +47,7 @@ jobs:
       with:
         name: docs
         path: docs/_build/
+        retention-days: 1
 
   test:
     name: test py${{ matrix.python }} with redis:${{ matrix.redis }} on ${{ matrix.os }}
